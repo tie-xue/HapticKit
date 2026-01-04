@@ -1,5 +1,7 @@
 # HapticKit
 
+[English](README.md) | [中文](README_CN.md)
+
 A lightweight, optimized haptic feedback manager for iOS.
 
 ## Features
